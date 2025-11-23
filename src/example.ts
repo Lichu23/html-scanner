@@ -1,0 +1,1 @@
+const exmaple = "Hello World";

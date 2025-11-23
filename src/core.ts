@@ -7,7 +7,7 @@
  * The word "QR Code" is registered trademark of DENSO WAVE INCORPORATED
  * http://www.denso-wave.com/qrcode/faqpatent-e.html
  */
-
+ //////HplaaasdsaD
 /**
  * Code formats supported by this library.
  */
